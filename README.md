@@ -1,17 +1,17 @@
 # DeepRabGTPSite: Sequence-Based Prediction and Annotation Audit of GTP-Binding Residues in Vesicle-Trafficking GTPases Using ProtT5 and Multi-Window CNNs
 
-Wei-En Jhang<sup>1※</sup>, Sin-Siang Wei<sup>1※</sup>, Yu-Han Weng<sup>1†</sup>, Yi-Ting Chung<sup>1†</sup>, Yu-Yen Ou<sup>1,2\*</sup>
+Wei-En Jhang&lt;sup&gt;1※&lt;/sup&gt;, Sin-Siang Wei&lt;sup&gt;1※&lt;/sup&gt;, Yu-Han Weng&lt;sup&gt;1†&lt;/sup&gt;, Yi-Ting Chung&lt;sup&gt;1†&lt;/sup&gt;, Yu-Yen Ou&lt;sup&gt;1,2\*&lt;/sup&gt;
 
-<sup>1</sup> Department of Computer Science and Engineering, Yuan Ze University, Chung-Li, 32003, Taiwan\
-<sup>2</sup> Master Program in Biomedical Informatics, Yuan Ze University, Chung-Li, 32003, Taiwan\
-<sup>\*</sup> Corresponding author: `yien@saturn.yzu.edu.tw`
+&lt;sup&gt;1&lt;/sup&gt; Department of Computer Science and Engineering, Yuan Ze University, Chung-Li, 32003, Taiwan\
+&lt;sup&gt;2&lt;/sup&gt; Master Program in Biomedical Informatics, Yuan Ze University, Chung-Li, 32003, Taiwan\
+&lt;sup&gt;\*&lt;/sup&gt; Corresponding author: `yien@saturn.yzu.edu.tw`
 
 | [🎇 Abstract](#abstract) | [📃 Dataset](#dataset) | [📊 Results](#results) | [📁 Repository](#repository) | [💾 Requirements](#requirements) | [📚 License](#license) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ---
 
-## 🎇 Abstract <a name="abstract"></a>
+## 🎇 Abstract &lt;a name=&quot;abstract&quot;&gt;&lt;/a&gt;
 
 **DeepRabGTPSite** is a sequence-based predictor of GTP-binding residues that pairs frozen **ProtT5** (`Rostlab/prot_t5_xl_half_uniref50-enc`, 1,024-d) residue embeddings with a deployed **2,048-filter multi-window convolutional neural network** (kernel lengths 4, 6, 8, and 10 over a 15-residue window `w = 7`, 1,000-unit ReLU dense layer, and a single sigmoid output unit; `66,922,449` trainable parameters). Across 131 vesicle-trafficking GTPases clustered at 40% global sequence identity (CD-HIT; 57,294 residues, 2,261 curated positives, 3.95% prevalence), leak-free protein-level 5-fold, 5-seed cross-validation with inner-validation thresholding (`0.4718`) achieved the highest mean AUROC (**0.9915**), MCC (**0.8451**, lowest SD `0.0062`), and accuracy (**0.9881**) among ProtT5 classifiers, significantly outperforming logistic regression (`p < 0.001`) while performing statistically comparably to lightweight nonlinear ProtT5 baselines (`p > 0.11`).
 
@@ -23,7 +23,7 @@ DeepRabGTPSite provides candidate residue-level GTP-binding annotations from seq
 
 ---
 
-## 📃 Dataset & Provenance Audit <a name="dataset"></a>
+## 📃 Dataset & Provenance Audit &lt;a name=&quot;dataset&quot;&gt;&lt;/a&gt;
 
 Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-superfamily and vesicle-trafficking GO terms (1,086 entries) and clustered with CD-HIT v4.8.1 (`-c 0.4 -n 2 -G 1 -aL 0.0 -aS 0.0`), retaining **131 sequences** totaling **57,294 residues** (2,261 GTP-binding positives, 3.95% prevalence; mean 437.4 aa, median 260.0 aa, range 163–1,500 aa; including multi-domain trafficking GTPases and one viral entry, `Q5UQ27`). Cross-fold BLOSUM62 auditing confirmed a global identity median of **33.77%** (max `48.88%`) and a conserved G-domain local identity median of **40.00%** (max `75.68%`).
 
@@ -46,11 +46,12 @@ Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-sup
 ---
 
 ## 🧠 Model Architecture
+
 ![image](figure/architecture.png)
 
 ---
 
-## 📊 Key Results <a name="results"></a>
+## 📊 Key Results &lt;a name=&quot;results&quot;&gt;&lt;/a&gt;
 
 ### 5-Fold, 5-Seed Protein-Level Cross-Validation (Frozen ProtT5, 1,024-d; Table 3a)
 
@@ -85,67 +86,45 @@ Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-sup
 
 ---
 
-## 📁 Repository Structure <a name="repository"></a>
+## 📁 Repository Structure &lt;a name=&quot;repository&quot;&gt;&lt;/a&gt;
 
 ```text
-
 DeepRabGTPSite/
-
 ├── figure/
-
-│   ├── workflow.jpg                          # Benchmark & 5-fold CV provenance-audit workflow (Figure 3)
-
-│   └── architecture.jpg                      # DeepRabGTPSite single-sigmoid ProtT5-MCNN architecture (Figure 2)
-
+│   ├── workflow.png                          # 研究流程與 5-fold 交叉驗證稽核流程圖（Figure 3）
+│   └── architecture.png                      # DeepRabGTPSite 單一 Sigmoid 輸出之 ProtT5-MCNN 架構圖（Figure 2）
 ├── data/
-
-│   ├── all_131.fasta                         # 131 CD-HIT (<40% global identity) GTPase sequences
-
-│   ├── fasta/                                # Exploratory 104/27 single-split FASTA files (Table 1b & Table 2)
-
-│   └── get_ProtTrans.py                      # Frozen ProtT5 embedding extraction
-
+│   ├── all_131.fasta                         # CD-HIT（全域序列相似度 < 40%）過濾後之 131 條 GTPase 序列
+│   ├── fasta/                                # 探索性 104/27 單次切分資料夾（train/、test/ 序列與殘基標籤，對應 Table 1b & Table 2）
+│   └── get_ProtTrans.py                      # 凍結權重 ProtT5 殘基嵌入特徵抽取腳本
 ├── dataset/
-
-│   └── get_dataset.py                        # UniProtKB retrieval & label preparation
-
+│   └── get_dataset.py                        # UniProtKB 資料擷取與 GTP 結合位點標籤整理腳本
 ├── audit/
-
-│   ├── audit_cross_fold_identity.py          # Cross-fold BLOSUM62 global & local identity audit
-
-│   ├── audit_protein_summary.csv             # Live UniProtKB protein-level provenance summary
-
-│   ├── audit_residue_labels.csv              # Per-residue evidence, granularity & Mg2+-only audit table
-
-│   ├── table5_motif_vs_regex_131.csv         # Motif-stratified recall & G-box regex comparison (Table 5)
-
-│   ├── evidence_stratified_recall.csv        # Evidence-stratified recall (experimental vs. propagated)
-
-│   ├── granularity_stratified_recall.csv     # Granularity-stratified recall (per-residue vs. range)
-
-│   └── switch1_granularity_breakdown.csv     # Switch I (G2) annotation granularity breakdown
-
-└── code/
-
-    ├── MCNN_npy.py                           # Exploratory single-split MCNN script (Table 2)
-
-    ├── run_nested_cv_benchmark.py            # Leak-free 5-fold, 5-seed CV & inner-val F1-max thresholding
-
-    ├── deeprabgtpsite_analysis_toolkit.py    # Paired protein-level cluster bootstrap & OOF metrics
-
-    ├── phase3_audit_and_regex_eval.py        # Table 5 stratification, G-box regex & 33-site Mg2+ masking
-
-    ├── phase4_alphafold_spatial_convergence.py # 130-protein AlphaFold 3D pocket convergence (Figure 6)
-
-    └── infer_case_studies_full_mcnn.py       # 5-fold ensemble inference on O76742, P51149, P51159 (Figure 5)
-
+│   ├── audit_cross_fold_identity.py          # 跨 fold BLOSUM62 全域與局部序列相似度稽核腳本
+│   ├── phase1_audit/                         # 即時 UniProtKB 標註來源、顆粒度與 Mg2+ 稽核表
+│   │   ├── audit_protein_summary.csv         # 131 個蛋白層級之標註來源與稽核摘要
+│   │   └── audit_residue_labels.csv          # 57,294 個殘基層級之證據代碼、區間/單點顆粒度與 Mg2+ 標記
+│   └── phase3_results_mcnn_full/             # Table 5 分層召回率與正規表示式評估結果表
+│       ├── table5_motif_vs_regex_131.csv     # G1–G5 保守 motif 與 G-box regex 召回率比較（Table 5）
+│       ├── evidence_stratified_recall.csv    # 依證據來源（實驗驗證 vs. 計算推論）分層之召回率
+│       └── granularity_stratified_recall.csv # 依標註顆粒度（單殘基 vs. 區間）分層之召回率
+├── code/
+│   ├── import_test.py                        # 套件與執行環境匯入測試腳本
+│   ├── MCNN_npy.py                           # 探索性 104/27 單次切分 MCNN 訓練腳本（Table 2）
+│   ├── run_nested_cv_benchmark.py            # 無洩漏 5-fold、5-seed 交叉驗證與內層驗證集 F1-max 閾值挑選（Table 3a）
+│   ├── deeprabgtpsite_analysis_toolkit.py    # 131 蛋白 OOF 指標計算與配對蛋白層級 cluster bootstrap 統計檢定（Table 4）
+│   ├── phase3_audit_and_regex_eval.py        # Table 5 分層評估、G-box regex 與 33 個 Mg2+ 位點遮罩分析
+│   ├── phase4_alphafold_spatial_convergence.py # 130 個 AlphaFold DB 結構之 3D 結合口袋收斂分析（Figure 6）
+│   └── infer_case_studies_full_mcnn.py       # 3 個未見外部測試目標（O76742、P51149、P51159）之 5-fold 集成推論（Figure 5）
+├── LICENSE.txt                               # Academic Free License v3.0 授權條款
+└── README.md                                 # 專案說明文件
 ```
 
 ---
 
-## 💾 Requirements <a name="requirements"></a>
+## 💾 Requirements &lt;a name=&quot;requirements&quot;&gt;&lt;/a&gt;
 
-Tested on **Python 3.12.7** with an NVIDIA GeForce RTX 4060 Ti (16 GB VRAM). *(Confirm `python -c "import tensorflow as tf; print(tf.__version__)"` in your environment so the version matches the manuscript.)*
+Tested on **Python 3.12.7** with an NVIDIA GeForce RTX 4060 Ti (16 GB VRAM).
 
 ```bash
 h5py==3.15.0
@@ -159,6 +138,6 @@ Pre-trained PLM checkpoints are publicly available from their original repositor
 
 ---
 
-## 📚 License <a name="license"></a>
+## 📚 License &lt;a name=&quot;license&quot;&gt;&lt;/a&gt;
 
 Licensed under the Academic Free License version 3.0.
