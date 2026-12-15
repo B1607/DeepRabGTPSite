@@ -1,10 +1,10 @@
 # DeepRabGTPSite: Sequence-Based Prediction and Annotation Audit of GTP-Binding Residues in Vesicle-Trafficking GTPases Using ProtT5 and Multi-Window CNNs
 
-Wei-En Jhang&lt;sup&gt;1※&lt;/sup&gt;, Sin-Siang Wei&lt;sup&gt;1※&lt;/sup&gt;, Yu-Han Weng&lt;sup&gt;1†&lt;/sup&gt;, Yi-Ting Chung&lt;sup&gt;1†&lt;/sup&gt;, Yu-Yen Ou&lt;sup&gt;1,2\*&lt;/sup&gt;
+Wei-En Jhang<sup>1※</sup>, Sin-Siang Wei<sup>1※</sup>, Yu-Han Weng<sup>1†</sup>, Yi-Ting Chung<sup>1†</sup>, Yu-Yen Ou<sup>1,2*</sup>
 
-&lt;sup&gt;1&lt;/sup&gt; Department of Computer Science and Engineering, Yuan Ze University, Chung-Li, 32003, Taiwan\
-&lt;sup&gt;2&lt;/sup&gt; Master Program in Biomedical Informatics, Yuan Ze University, Chung-Li, 32003, Taiwan\
-&lt;sup&gt;\*&lt;/sup&gt; Corresponding author: `yien@saturn.yzu.edu.tw`
+<sup>1</sup> Department of Computer Science and Engineering, Yuan Ze University, Chung-Li, 32003, Taiwan<br>
+<sup>2</sup> Master Program in Biomedical Informatics, Yuan Ze University, Chung-Li, 32003, Taiwan<br>
+<sup>*</sup> Corresponding author: `yien@saturn.yzu.edu.tw`
 
 | [🎇 Abstract](#abstract) | [📃 Dataset](#dataset) | [📊 Results](#results) | [📁 Repository](#repository) | [💾 Requirements](#requirements) | [📚 License](#license) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
