@@ -1,0 +1,132 @@
+accession,organism,protein_name,length,granularity,evidence_class,eco_codes,propagation_sources,n_gtp_residues,n_mg2_total,n_gtp_and_mg2,n_mg2_only,mg2_only_positions
+A1DZY4,Danio rerio,Ras-like protein family member 11A-like,253,range_only,propagated,ECO:0000250,UniProtKB:Q96A58,20,0,0,0,
+A2A825,Mus musculus,Ciliogenesis and planar polarity effector 2,258,per_residue_only,experimental,ECO:0000269;ECO:0007744,PDB:7Q3E;PubMed:35427153,12,0,0,0,
+A2YEQ6,Oryza sativa subsp. indica,GTP-binding nuclear protein Ran-3,226,mixed,propagated,ECO:0000250,UniProtKB:P62825,16,0,0,0,
+A5WW21,Danio rerio,Ras and EF-hand domain-containing protein,663,per_residue_only,propagated,ECO:0000250,UniProtKB:Q15771,10,3,2,1,522
+A8HN58,Chlamydomonas reinhardtii,Intraflagellar transport protein 27,204,range_only,propagated,ECO:0000250,,17,0,0,0,
+B2IZD3,Nostoc punctiforme (strain ATCC 29133 / PCC 73102),Bacterial dynamin-like protein,693,range_only,experimental,ECO:0000269;ECO:0007744,PDB:2J68;PubMed:17122778,15,0,0,0,
+B3LF48,Arabidopsis thaliana,EH domain-containing protein 2,546,mixed,propagated,ECO:0000250;ECO:0000255,PROSITE-ProRule:PRU00758;UniProtKB:Q8BH64,18,0,0,0,
+F4HPR5,Arabidopsis thaliana,Dynamin-related protein 5A,817,range_only,propagated,ECO:0000250,,17,0,0,0,
+G0SGC7,Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719),"Dynamin-like GTPase MGM1, mitochondrial",939,per_residue_only,propagated,ECO:0000250,UniProtKB:O60313,9,3,1,2,"286,359"
+O13876,Schizosaccharomyces pombe (strain 972 / ATCC 24843),GTP-binding protein ypt4,234,range_only,propagated,ECO:0000255,,13,0,0,0,
+O18412,Drosophila melanogaster,Transmembrane GTPase fzo,718,mixed,propagated,ECO:0000250,UniProtKB:Q8IWA4,11,0,0,0,
+O35303,Rattus norvegicus,Dynamin-1-like protein,755,range_only,propagated,ECO:0000250,UniProtKB:O00429,20,0,0,0,
+O95661,Homo sapiens,GTP-binding protein Di-Ras3,229,range_only,propagated,ECO:0000250,UniProtKB:Q96HU8,26,0,0,0,
+O95755,Homo sapiens,Ras-related protein Rab-36,267,per_residue_only,propagated,ECO:0000250,UniProtKB:P20340,14,3,2,1,112
+P01120,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),Ras-like protein 2,322,range_only,propagated,ECO:0000250,UniProtKB:P01112,22,0,0,0,
+P13856,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),Ras-related protein RSR1,272,range_only,propagated,ECO:0000250,,17,0,0,0,
+P21576,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),Vacuolar protein sorting-associated protein 1,704,range_only,propagated,ECO:0000255,,17,0,0,0,
+P23640,Rattus norvegicus,Ras-related protein Rab-27A,221,per_residue_only,propagated,ECO:0000250,UniProtKB:P51159,15,3,2,1,74
+P24498,Geodia cydonium,Ras-like protein,209,range_only,propagated,ECO:0000250,,17,0,0,0,
+P27619,Drosophila melanogaster,Dynamin,877,range_only,propagated,ECO:0000250,UniProtKB:O00429,20,0,0,0,
+P32266,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),"Dynamin-like GTPase MGM1, mitochondrial",881,per_residue_only,mixed,ECO:0000250;ECO:0000305;ECO:0007744,PDB:6JSJ;PubMed:32041880;UniProtKB:O60313,10,3,1,2,"244,317"
+P33153,Candida albicans (strain WO-1),GTP-binding RHO-like protein,346,per_residue_only,propagated,ECO:0000250,UniProtKB:P06780,13,2,2,0,
+P33238,Anas platyrhynchos,Interferon-induced GTP-binding protein Mx,721,range_only,propagated,ECO:0000255,,17,0,0,0,
+P34443,Caenorhabditis elegans,GTP-binding protein Rheb homolog 1,207,per_residue_only,propagated,ECO:0000250,UniProtKB:Q15382,8,2,2,0,
+P35288,Mus musculus,Ras-related protein Rab-23,237,per_residue_only,propagated,ECO:0000250,UniProtKB:P20340;UniProtKB:Q9ULC3,14,3,2,1,64
+P35290,Mus musculus,Ras-related protein Rab-24,203,per_residue_only,propagated,ECO:0000250,UniProtKB:P62820,8,3,2,1,63
+P35294,Mus musculus,Ras-related protein Rab-19,217,per_residue_only,propagated,ECO:0000250,UniProtKB:Q9H0U4,18,3,2,1,72
+P36018,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein YPT52,234,range_only,propagated,ECO:0000250,,17,0,0,0,
+P38146,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein YPT10,199,range_only,propagated,ECO:0000250,,17,0,0,0,
+P38297,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),Mitofusin FZO1,855,mixed,propagated,ECO:0000250,UniProtKB:Q8IWA4,11,0,0,0,
+P38987,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),Protein TEM1,245,range_only,propagated,ECO:0000250,,17,0,0,0,
+P48559,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein YPT11,417,range_only,propagated,ECO:0000255,,17,0,0,0,
+P53879,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein RHO5,331,per_residue_only,propagated,ECO:0000250,UniProtKB:P06780,10,2,2,0,
+P61587,Homo sapiens,Rho-related GTP-binding protein RhoE,244,per_residue_only,experimental,ECO:0000269;ECO:0007744,PDB:1M7B;PubMed:12163169,13,2,2,0,
+P83509,Canis lupus familiaris,Rho GTPase-activating protein 35,1500,mixed,propagated,ECO:0000250,UniProtKB:Q9NRY4,17,0,0,0,
+P87320,Schizosaccharomyces pombe (strain 972 / ATCC 24843),"Dynamin-like GTPase msp1, mitochondrial",903,per_residue_only,propagated,ECO:0000250,UniProtKB:O60313;UniProtKB:P32266,10,3,1,2,"297,370"
+Q00245,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein RHO3,231,per_residue_only,propagated,ECO:0000250,UniProtKB:P06780,13,2,2,0,
+Q09748,Schizosaccharomyces pombe (strain 972 / ATCC 24843),Dynamin-related protein dnm1,781,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q15669,Homo sapiens,Rho-related GTP-binding protein RhoH,191,per_residue_only,propagated,ECO:0000250,UniProtKB:P61586,9,3,2,1,58
+Q18969,Caenorhabditis elegans,Ras-related protein rab-39,229,range_only,propagated,ECO:0000250,UniProtKB:P62820,5,0,0,0,
+Q1ZXE7,Dictyostelium discoideum,Ras-related protein RabZ,229,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q23424,Caenorhabditis elegans,Transmembrane GTPase fzo-1,774,mixed,propagated,ECO:0000250,UniProtKB:Q8IWA4,11,0,0,0,
+Q32NS2,Xenopus laevis,NF-kappa-B inhibitor-interacting Ras-like protein 2,163,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q3SZA1,Bos taurus,Rho-related GTP-binding protein RhoF,215,per_residue_only,propagated,ECO:0000250,UniProtKB:P61586,12,4,2,2,"77,112"
+Q4PB75,Mycosarcoma maydis,Mitochondrial Rho GTPase 1,752,range_only,propagated,ECO:0000255,,34,0,0,0,
+Q4X241,Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293),Ras-like protein B,239,range_only,propagated,ECO:0000250,UniProtKB:P01112,22,0,0,0,
+Q54EW9,Dictyostelium discoideum,Ras-related protein RabU,194,range_only,propagated,ECO:0000250,,18,0,0,0,
+Q54FK5,Dictyostelium discoideum,Ras-related protein RabN1,216,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54G48,Dictyostelium discoideum,Ras-related protein RabO,218,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54MH8,Dictyostelium discoideum,Dynamin-like protein B,808,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q54P07,Dictyostelium discoideum,Ras-related protein Rab-32D,228,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54RX9,Dictyostelium discoideum,Putative ras-related protein Rab-5B,214,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54RY4,Dictyostelium discoideum,Ras-related protein RabV,233,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54SD0,Dictyostelium discoideum,Ras-related protein RabS,221,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54SV1,Dictyostelium discoideum,Ras-related protein RabY,236,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q54YY4,Dictyostelium discoideum,Rho-related protein racN,219,per_residue_only,propagated,ECO:0000250,UniProtKB:P63000,16,3,2,1,91
+Q54Z85,Dictyostelium discoideum,Rho-related protein racO,276,per_residue_only,propagated,ECO:0000250,UniProtKB:P63000,12,3,2,1,101
+Q550Q4,Dictyostelium discoideum,GTP-binding protein Rheb homolog,185,per_residue_only,propagated,ECO:0000250,UniProtKB:Q15382,9,2,2,0,
+Q55AX0,Dictyostelium discoideum,Dynamin-like protein C,904,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q55BW0,Dictyostelium discoideum,Ras-related protein rapC,278,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q55E31,Dictyostelium discoideum,Ras-related protein Rab-32B,260,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q55EG6,Dictyostelium discoideum,Ras-related protein RabT1,222,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q55ET3,Dictyostelium discoideum,Ras-related protein RabQ,204,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q55F94,Dictyostelium discoideum,Dynamin-like protein A,880,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q55G45,Dictyostelium discoideum,Probable mitochondrial Rho GTPase gemA,658,range_only,propagated,ECO:0000255,,33,0,0,0,
+Q580S0,Trypanosoma brucei brucei (strain 927/4 GUTat10.1),Intraflagellar transport protein 27 homolog,183,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q5ABR2,Candida albicans (strain SC5314 / ATCC MYA-2876),Mitochondrial Rho GTPase 1,716,range_only,propagated,ECO:0000255,,32,0,0,0,
+Q5F499,Gallus gallus,"Dynamin-like GTPase OPA1, mitochondrial",977,per_residue_only,propagated,ECO:0000250,UniProtKB:O60313,9,3,1,2,"340,415"
+Q5M7D1,Xenopus laevis,DnaJ homolog subfamily C member 27-B,276,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q5R573,Pongo abelii,Rab-like protein 2A,229,per_residue_only,propagated,ECO:0000250,UniProtKB:P62820,11,3,2,1,76
+Q5UQ27,Acanthamoeba polyphaga mimivirus,Probable Rab-related GTPase,215,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q6C2J1,Yarrowia lipolytica (strain CLIB 122 / E 150),Mitochondrial Rho GTPase 1,665,range_only,propagated,ECO:0000255,,36,0,0,0,
+Q6IQ22,Homo sapiens,Ras-related protein Rab-12,340,per_residue_only,propagated,ECO:0000250,UniProtKB:P61026,14,3,2,1,193
+Q75J93,Dictyostelium discoideum,Circularly permutated Ras protein 1,842,range_only,propagated,ECO:0000250;ECO:0000255,,17,0,0,0,
+Q76NM7,Plasmodium falciparum (isolate 3D7),Ras-related protein Rab-5B,207,range_only,propagated,ECO:0000250,UniProtKB:P20339;UniProtKB:P61020,28,0,0,0,
+Q7YU24,Drosophila melanogaster,Transmembrane GTPase Marf,810,mixed,propagated,ECO:0000250,UniProtKB:Q8IWA4,11,0,0,0,
+Q7Z6P3,Homo sapiens,Ras-related protein Rab-44,1021,per_residue_only,propagated,ECO:0000250,UniProtKB:P62820,10,3,2,1,888
+Q84N64,Arabidopsis thaliana,Dynamin-like protein ARC5,777,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q86JC8,Dictyostelium discoideum,Ras-related protein RabH,198,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q86JP5,Dictyostelium discoideum,Ras-related protein RabR,307,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q8IMX7,Drosophila melanogaster,Mitochondrial Rho GTPase,652,range_only,propagated,ECO:0000255,,34,0,0,0,
+Q8MYF2,Dictyostelium discoideum,Ras-related protein RabJ,256,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q8S944,Arabidopsis thaliana,Dynamin-related protein 3A,808,range_only,propagated,ECO:0000250;ECO:0000255,,17,0,0,0,
+Q8WQ53,Geodia cydonium,Ras-related protein Rab-21,229,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q91V93,Mus musculus,Rho-related BTB domain-containing protein 2,728,per_residue_only,propagated,ECO:0000250,UniProtKB:P61586,8,3,2,1,84
+Q94263,Caenorhabditis elegans,Mitochondrial Rho GTPase 1,625,range_only,propagated,ECO:0000255,,34,0,0,0,
+Q94464,Dictyostelium discoideum,Dynamin-A,853,range_only,propagated,ECO:0000250,UniProtKB:O00429,20,0,0,0,
+Q9EQT3,Mus musculus,Rho-related GTP-binding protein RhoU,261,per_residue_only,propagated,ECO:0000250,UniProtKB:P61586,9,3,2,1,106
+Q9FNX5,Arabidopsis thaliana,Phragmoplastin DRP1E,624,range_only,propagated,ECO:0000250,UniProtKB:P42697,16,0,0,0,
+Q9GP33,Echinococcus multilocularis,Probable Ras-related protein Rab-4A,223,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q9GPQ9,Dictyostelium discoideum,Rho-related protein racJ,205,per_residue_only,propagated,ECO:0000250,UniProtKB:P63000,12,3,2,1,98
+Q9GPR2,Dictyostelium discoideum,Rho-related protein racI,205,per_residue_only,propagated,ECO:0000250,UniProtKB:P63000,12,3,2,1,94
+Q9H0N0,Homo sapiens,Ras-related protein Rab-6C,254,per_residue_only,propagated,ECO:0000250,UniProtKB:P20340,15,2,1,1,68
+Q9H628,Homo sapiens,Ras-related and estrogen-regulated growth inhibitor-like protein,204,no_gtp_binding,other_or_none,,,0,0,0,0,
+Q9LQ55,Arabidopsis thaliana,Dynamin-2B,920,range_only,propagated,ECO:0000250,UniProtKB:O00429,20,0,0,0,
+Q9NGC3,Drosophila melanogaster,Centaurin-gamma-1A,995,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q9NX57,Homo sapiens,Ras-related protein Rab-20,234,per_residue_only,propagated,ECO:0000250,UniProtKB:P62820,11,3,2,1,55
+Q9NYN1,Homo sapiens,Ras-like protein family member 12,266,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q9TVU5,Theileria parva,Ras-related protein Rab-1,220,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q9U1M9,Dictyostelium discoideum,Dynamin-B,920,range_only,propagated,ECO:0000250,UniProtKB:O00429,20,0,0,0,
+Q9USY7,Schizosaccharomyces pombe (strain 972 / ATCC 24843),Transmembrane GTPase fzo1,758,mixed,propagated,ECO:0000250,UniProtKB:Q8IWA4,11,0,0,0,
+Q9VP48,Drosophila melanogaster,Ras-related protein Rab-26,388,range_only,propagated,ECO:0000250,UniProtKB:P35285,17,0,0,0,
+Q9XWR6,Caenorhabditis elegans,Ras-related protein Rab-28,248,range_only,mixed,ECO:0000250;ECO:0000305,PubMed:27930654;UniProtKB:P51157,21,0,0,0,
+Q9Y272,Homo sapiens,Dexamethasone-induced Ras-related protein 1,281,range_only,propagated,ECO:0000250,,17,0,0,0,
+O59781,Schizosaccharomyces pombe (strain 972 / ATCC 24843),Mitochondrial Rho GTPase 1,630,range_only,propagated,ECO:0000255,,34,0,0,0,
+P25378,Saccharomyces cerevisiae (strain ATCC 204508 / S288c),GTP-binding protein RHB1,209,per_residue_only,propagated,ECO:0000250,UniProtKB:Q15382,9,2,2,0,
+P34147,Dictyostelium discoideum,Rho-related protein racA,598,per_residue_only,propagated,ECO:0000250,UniProtKB:P63000,19,3,2,1,92
+P35292,Mus musculus,Ras-related protein Rab-17,214,per_residue_only,propagated,ECO:0000250,UniProtKB:P20338,9,3,2,1,73
+P41925,Yarrowia lipolytica (strain CLIB 122 / E 150),Ras-like GTP-binding protein RYL2,209,range_only,propagated,ECO:0000250,,17,0,0,0,
+P90726,Caenorhabditis briggsae,Ras-related protein Rab-18,202,per_residue_only,propagated,ECO:0000250,UniProtKB:Q9NP72,12,0,0,0,
+Q09930,Caenorhabditis elegans,GTP-binding protein drn-1,219,range_only,propagated,ECO:0000250,UniProtKB:Q96HU8,26,0,0,0,
+Q19143,Caenorhabditis elegans,NF-kappa-B inhibitor-interacting Ras-like protein,199,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q20365,Caenorhabditis elegans,Ras-related protein Rab-33,307,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q22908,Caenorhabditis elegans,Ras and EF-hand domain-containing protein homolog,634,range_only,propagated,ECO:0000250,UniProtKB:Q8IZ41,12,0,0,0,
+Q54FG4,Dictyostelium discoideum,Ras-related protein RabP,232,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q553R6,Dictyostelium discoideum,Ras-related protein RabX,444,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q5SSG5,Mus musculus,Ras-like protein family member 10B,203,range_only,propagated,ECO:0000250,,16,0,0,0,
+Q68CJ6,Homo sapiens,Nuclear GTPase SLIP-GC,796,range_only,propagated,ECO:0000255,,8,0,0,0,
+Q7Z444,Homo sapiens,GTPase ERas,233,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q86L51,Dictyostelium discoideum,Ras-related protein rapB,205,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q8IZ41,Homo sapiens,Ras and EF-hand domain-containing protein,740,per_residue_only,propagated,ECO:0000250,UniProtKB:Q15771,11,3,2,1,596
+Q8VEL9,Mus musculus,GTP-binding protein REM 2,341,range_only,propagated,ECO:0000250,UniProtKB:Q8IYK8,14,0,0,0,
+Q96S21,Homo sapiens,Ras-related protein Rab-40C,281,per_residue_only,propagated,ECO:0000250,UniProtKB:P62820,7,2,1,1,69
+Q99490,Homo sapiens,"Arf-GAP with GTPase, ANK repeat and PH domain-containing protein 2",1192,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q9BSW2,Homo sapiens,EF-hand calcium-binding domain-containing protein 4B,731,per_residue_only,propagated,ECO:0000250,UniProtKB:P63012,14,3,2,1,600
+Q9C5J9,Arabidopsis thaliana,Small GTPase LIP1,342,range_only,propagated,ECO:0000255,,17,0,0,0,
+Q9D8T3,Mus musculus,GTPase RhebL1,184,mixed,propagated,ECO:0000250,UniProtKB:Q15382;UniProtKB:Q8TAI7,20,1,1,0,
+Q9LNK1,Arabidopsis thaliana,Ras-related protein RABA3,237,range_only,propagated,ECO:0000250,,19,0,0,0,
+Q9SJ11,Arabidopsis thaliana,Ras-related protein RABG2,212,range_only,propagated,ECO:0000250,,19,0,0,0,
+Q9V4L4,Drosophila melanogaster,NF-kappa-B inhibitor-interacting Ras-like protein,201,range_only,propagated,ECO:0000250,,17,0,0,0,
+Q9ZP55,Arabidopsis thaliana,Dynamin-related protein 4C,669,range_only,propagated,ECO:0000250,,17,0,0,0,

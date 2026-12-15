@@ -1,0 +1,8 @@
+Motif_Class,Annotated_Positives,Model_Recall,Model_Mean_Score,Regex_Recall
+G1_Ploop,940,0.9968,0.9059,1.0
+G2_SwitchI_Thr,14,0.0714,0.1904,0.0
+G2_SwitchI_other,29,0.1034,0.2125,0.0
+G3_DxxG,243,0.9588,0.792,1.0
+G4_NKxD,237,1.0,0.8898,1.0
+G5_SAK,38,0.3158,0.3607,1.0
+Outside_Gboxes,760,0.7132,0.6444,0.0
