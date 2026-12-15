@@ -88,34 +88,57 @@ Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-sup
 ## 📁 Repository Structure <a name="repository"></a>
 
 ```text
+
 DeepRabGTPSite/
+
 ├── figure/
-│   ├── workflow.png                          # Benchmark & 5-fold CV provenance-audit workflow (Figure 3)
-│   └── architecture.png                      # DeepRabGTPSite single-sigmoid ProtT5-MCNN architecture (Figure 2)
+
+│   ├── workflow.jpg                          # Benchmark & 5-fold CV provenance-audit workflow (Figure 3)
+
+│   └── architecture.jpg                      # DeepRabGTPSite single-sigmoid ProtT5-MCNN architecture (Figure 2)
+
 ├── data/
+
 │   ├── all_131.fasta                         # 131 CD-HIT (<40% global identity) GTPase sequences
-│   ├── splits/                               # UniProt accession list & 5-fold, 5-seed split assignments
+
 │   ├── fasta/                                # Exploratory 104/27 single-split FASTA files (Table 1b & Table 2)
+
 │   └── get_ProtTrans.py                      # Frozen ProtT5 embedding extraction
+
 ├── dataset/
+
 │   └── get_dataset.py                        # UniProtKB retrieval & label preparation
+
 ├── audit/
+
 │   ├── audit_cross_fold_identity.py          # Cross-fold BLOSUM62 global & local identity audit
-│   ├── phase1_audit/                         # Live UniProtKB provenance, granularity & Mg2+-only audit tables
-│   └── phase3_results_mcnn_full/             # Motif-, granularity- & evidence-stratified recall (Table 5)
-├── code/
-│   ├── MCNN_npy.py                           # Exploratory single-split MCNN script (Table 2)
-│   ├── run_nested_cv_benchmark.py            # Leak-free 5-fold, 5-seed CV & inner-val F1-max thresholding
-│   ├── deeprabgtpsite_analysis_toolkit.py    # Paired protein-level cluster bootstrap & OOF metrics
-│   ├── phase3_audit_and_regex_eval.py        # Table 5 stratification, G-box regex & 33-site Mg2+ masking
-│   ├── phase4_alphafold_spatial_convergence.py # 130-protein AlphaFold 3D pocket convergence (Figure 6)
-│   └── infer_case_studies_full_mcnn.py       # 5-fold ensemble inference on O76742, P51149, P51159 (Figure 5)
-├── weights/
-│   └── deeprabgtpsite_2048_5fold/            # Trained 5-fold DeepRabGTPSite (2,048-filter) model weights
-└── outputs/
-    ├── oof_scores_full_bs1024/               # Per-residue 5-seed OOF predictions for DeepRabGTPSite
-    ├── oof_scores/                           # Per-residue OOF predictions for matched baselines
-    └── phase4_spatial_mcnn_full/             # 130-protein 3D pocket convergence outputs
+
+│   ├── audit_protein_summary.csv             # Live UniProtKB protein-level provenance summary
+
+│   ├── audit_residue_labels.csv              # Per-residue evidence, granularity & Mg2+-only audit table
+
+│   ├── table5_motif_vs_regex_131.csv         # Motif-stratified recall & G-box regex comparison (Table 5)
+
+│   ├── evidence_stratified_recall.csv        # Evidence-stratified recall (experimental vs. propagated)
+
+│   ├── granularity_stratified_recall.csv     # Granularity-stratified recall (per-residue vs. range)
+
+│   └── switch1_granularity_breakdown.csv     # Switch I (G2) annotation granularity breakdown
+
+└── code/
+
+    ├── MCNN_npy.py                           # Exploratory single-split MCNN script (Table 2)
+
+    ├── run_nested_cv_benchmark.py            # Leak-free 5-fold, 5-seed CV & inner-val F1-max thresholding
+
+    ├── deeprabgtpsite_analysis_toolkit.py    # Paired protein-level cluster bootstrap & OOF metrics
+
+    ├── phase3_audit_and_regex_eval.py        # Table 5 stratification, G-box regex & 33-site Mg2+ masking
+
+    ├── phase4_alphafold_spatial_convergence.py # 130-protein AlphaFold 3D pocket convergence (Figure 6)
+
+    └── infer_case_studies_full_mcnn.py       # 5-fold ensemble inference on O76742, P51149, P51159 (Figure 5)
+
 ```
 
 ---
