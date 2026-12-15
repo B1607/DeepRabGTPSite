@@ -1,0 +1,6 @@
+﻿Model,Params,Total_131_s,ms_per_protein,ms_per_1k_res,Peak_VRAM_MB
+Logistic Regression (ProtT5),1025,8.321,63.52,145.23,10.0
+"Shallow MLP (ProtT5, w=0)",131329,17.033,130.03,297.3,71.6
+"Compact MCNN (ProtT5, 64)",1868289,46.565,355.46,812.74,304.6
+"DeepRabGTPSite (ProtT5, 2048)",66922449,217.953,1663.77,3804.12,973.8
+"Shallow MLP (ESM-2 3B, w=0)",327937,21.548,164.49,376.09,78.5

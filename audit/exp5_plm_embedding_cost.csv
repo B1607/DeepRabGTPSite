@@ -1,0 +1,3 @@
+﻿Encoder,Load_s,Total_131_s,ms_per_protein,ms_per_1k_res,Peak_VRAM_GB
+"ProtT5-XL-U50 (1,024-d, fp16)",1.91,12.55,95.8,219.1,3.86
+"ESM-2 3B (2,560-d, fp16)",683.34,16.22,123.8,283.1,6.24
