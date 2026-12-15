@@ -11,7 +11,7 @@ Wei-En Jhang&lt;sup&gt;1※&lt;/sup&gt;, Sin-Siang Wei&lt;sup&gt;1※&lt;/sup&gt
 
 ---
 
-## 🎇 Abstract &lt;a name=&quot;abstract&quot;&gt;&lt;/a&gt;
+## 🎇 Abstract 
 
 **DeepRabGTPSite** is a sequence-based predictor of GTP-binding residues that pairs frozen **ProtT5** (`Rostlab/prot_t5_xl_half_uniref50-enc`, 1,024-d) residue embeddings with a deployed **2,048-filter multi-window convolutional neural network** (kernel lengths 4, 6, 8, and 10 over a 15-residue window `w = 7`, 1,000-unit ReLU dense layer, and a single sigmoid output unit; `66,922,449` trainable parameters). Across 131 vesicle-trafficking GTPases clustered at 40% global sequence identity (CD-HIT; 57,294 residues, 2,261 curated positives, 3.95% prevalence), leak-free protein-level 5-fold, 5-seed cross-validation with inner-validation thresholding (`0.4718`) achieved the highest mean AUROC (**0.9915**), MCC (**0.8451**, lowest SD `0.0062`), and accuracy (**0.9881**) among ProtT5 classifiers, significantly outperforming logistic regression (`p < 0.001`) while performing statistically comparably to lightweight nonlinear ProtT5 baselines (`p > 0.11`).
 
@@ -23,7 +23,7 @@ DeepRabGTPSite provides candidate residue-level GTP-binding annotations from seq
 
 ---
 
-## 📃 Dataset & Provenance Audit &lt;a name=&quot;dataset&quot;&gt;&lt;/a&gt;
+## 📃 Dataset & Provenance Audit 
 
 Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-superfamily and vesicle-trafficking GO terms (1,086 entries) and clustered with CD-HIT v4.8.1 (`-c 0.4 -n 2 -G 1 -aL 0.0 -aS 0.0`), retaining **131 sequences** totaling **57,294 residues** (2,261 GTP-binding positives, 3.95% prevalence; mean 437.4 aa, median 260.0 aa, range 163–1,500 aa; including multi-domain trafficking GTPases and one viral entry, `Q5UQ27`). Cross-fold BLOSUM62 auditing confirmed a global identity median of **33.77%** (max `48.88%`) and a conserved G-domain local identity median of **40.00%** (max `75.68%`).
 
@@ -51,7 +51,7 @@ Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-sup
 
 ---
 
-## 📊 Key Results &lt;a name=&quot;results&quot;&gt;&lt;/a&gt;
+## 📊 Key Results 
 
 ### 5-Fold, 5-Seed Protein-Level Cross-Validation (Frozen ProtT5, 1,024-d; Table 3a)
 
@@ -86,7 +86,7 @@ Sequences and UniProtKB `BINDING` ("GTP") annotations were retrieved via Ras-sup
 
 ---
 
-## 📁 Repository Structure &lt;a name=&quot;repository&quot;&gt;&lt;/a&gt;
+## 📁 Repository Structure 
 
 ```text
 DeepRabGTPSite/
@@ -122,7 +122,7 @@ DeepRabGTPSite/
 
 ---
 
-## 💾 Requirements &lt;a name=&quot;requirements&quot;&gt;&lt;/a&gt;
+## 💾 Requirements 
 
 Tested on **Python 3.12.7** with an NVIDIA GeForce RTX 4060 Ti (16 GB VRAM).
 
@@ -138,6 +138,6 @@ Pre-trained PLM checkpoints are publicly available from their original repositor
 
 ---
 
-## 📚 License &lt;a name=&quot;license&quot;&gt;&lt;/a&gt;
+## 📚 License 
 
 Licensed under the Academic Free License version 3.0.
