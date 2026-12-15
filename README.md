@@ -19,7 +19,7 @@ Auditing live UniProtKB records (December 2026) revealed that **96.5%** of GTP-b
 
 DeepRabGTPSite provides candidate residue-level GTP-binding annotations from sequence alone to support structural mapping, mutagenesis prioritization, and pocket annotation across Rab and vesicle-trafficking GTPases. Predictions do not separate GTP from GDP binding within the same orthosteric pocket and do not establish functional modulation direction, compound selectivity, or therapeutic efficacy.
 
-![image](figure/workflow.png)
+![image](figure/workflow.png) 
 
 ---
 
